@@ -1,0 +1,19 @@
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2%;
+}
+
+.loadMore {
+  margin-top: 2rem;
+  border: 1px solid #000;
+  padding: 1.6em 1.2em;
+  background-color: #fff;
+  color: #000;
+}
+
+.page {
+  padding: 2rem;
+  min-height: 46rem;
+  clear: both;
+}

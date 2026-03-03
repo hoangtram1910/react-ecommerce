@@ -1,0 +1,97 @@
+@media (max-width: 966px) {
+    .navbar {
+        display: inline-block;
+    }
+}
+
+@media (min-width: 967px) {
+    .navbar {
+        display: flex;
+    }
+}
+
+.navbar {
+    gap: 1rem;
+    padding-bottom: 3rem;
+    border-bottom: solid 1px #000;
+    padding: 2rem;
+}
+
+.logo {
+    border: solid 1px #DDD;
+    color: #000;
+    text-transform: uppercase;
+    width: 125px;
+    height: 50px;
+    line-height: 50px;
+    font-weight: 400;
+    font-size: 2rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+    line-height: 50px;
+    flex: 60%;
+}
+
+.nav-links a {
+    color: #000;
+}
+
+.nav-button {
+    flex: 6%;
+    text-align: right;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-button input {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    min-width: 200px;
+}
+
+.cart-header {
+    position: relative;
+}
+
+.cart-header span {
+    text-align: center;
+    line-height: 25px;
+    height: 25px;
+    width: 25px;
+    position: absolute;
+    right: 0;
+    border: solid 1px #000;
+    border-radius: 50%;
+    color: #000;
+    z-index: 1;
+    background: #fff;
+    top: 1px;
+}
+
+.search-icon {
+    
+}
+
+.search-nav {
+    display: flex;
+    border: solid 1px #333;
+    padding: 5px;
+    border-radius: 5px;
+    align-items: center;
+}
+
+.search-nav input:focus,
+.search-nav input:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.logo a:hover {
+    color: #000;
+    text-decoration: none;
+}
+

@@ -1,0 +1,49 @@
+.listcart {
+    color: #000;
+}
+
+.listcart table {
+    width: 100%;
+}
+
+.arrow {
+    /**filter: invert(0.5) sepia(1) saturate(5) hue-rotate(175deg); **/
+}
+
+.arrow-up {
+    transform: rotate(180deg);
+}
+
+.arrow-down {
+}
+
+.qty {
+    border: solid 1px #333;
+    border-radius: 15px;
+    width: 150px;
+    color: #333;
+    display: flex;
+}
+
+.qty-input {
+    flex: 50%;
+    padding: 8px 0;
+}
+
+.qty-icon {
+    display: block;
+    border-left: solid 1px #333;
+    clear: both;
+    flex: 0%;
+}
+
+.qty-icon button {
+    width: 100%;
+    background: none;
+    border: none;
+}
+
+.qty-icon button:nth-child(2) {
+    border-top: solid 1px #333;
+    padding-top: 2px;
+}
